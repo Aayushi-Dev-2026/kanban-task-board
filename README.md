@@ -72,6 +72,6 @@ Follow these sequential terminal commands to clone and spin up the environment l
 ---
 
 ## 🔗 Live Demo
-**View the site live here:** [Insert your Vercel or Netlify link here]
+**View the site live here:** [https://kanban-task-board-flame.vercel.app/]
 
 ---
